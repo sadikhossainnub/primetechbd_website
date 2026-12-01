@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#05060a"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <clipPath id="circle">
+      <circle cx="120" cy="120" r="118"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#circle)">
+    <rect width="240" height="240" fill="url(#bg)"/>
+    <circle cx="120" cy="120" r="105" fill="none" stroke="url(#accent)" stroke-opacity="0.2" stroke-width="1.5"/>
+    <!-- Hoodie / Smart Casual -->
+    <path d="M38 240 C42 184 74 164 120 164 C166 164 198 184 202 240 Z" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1.5"/>
+    <path d="M98 164 Q120 188 142 164" fill="none" stroke="url(#accent)" stroke-width="3"/>
+    <!-- Neck -->
+    <rect x="107" y="138" width="26" height="30" rx="11" fill="#d4a373"/>
+    <!-- Head -->
+    <ellipse cx="120" cy="105" rx="37" ry="43" fill="#deb38a"/>
+    <!-- Hair -->
+    <path d="M82 96 C82 62 104 50 122 50 C142 50 158 64 158 96 C150 78 138 72 120 72 C102 72 90 78 82 96 Z" fill="#111827"/>
+    <!-- Glasses -->
+    <rect x="91" y="96" width="24" height="16" rx="5" fill="none" stroke="#22d3ee" stroke-width="2.2"/>
+    <rect x="125" y="96" width="24" height="16" rx="5" fill="none" stroke="#22d3ee" stroke-width="2.2"/>
+    <line x1="115" y1="103" x2="125" y2="103" stroke="#22d3ee" stroke-width="2.2"/>
+    <circle cx="103" cy="104" r="3.2" fill="#0f172a"/>
+    <circle cx="137" cy="104" r="3.2" fill="#0f172a"/>
+    <!-- Smile -->
+    <path d="M109 125 Q120 132 131 125" fill="none" stroke="#7c4a2d" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+</svg>

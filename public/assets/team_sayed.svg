@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#05060a"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <clipPath id="circle">
+      <circle cx="120" cy="120" r="118"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#circle)">
+    <rect width="240" height="240" fill="url(#bg)"/>
+    <circle cx="120" cy="120" r="105" fill="none" stroke="url(#accent)" stroke-opacity="0.2" stroke-width="1.5"/>
+    <!-- Shoulders / Suit -->
+    <path d="M36 240 C38 182 72 162 120 162 C168 162 202 182 204 240 Z" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1.5"/>
+    <!-- Shirt & Tie -->
+    <path d="M98 164 L120 205 L142 164 Z" fill="#e2e8f0"/>
+    <path d="M116 172 L124 172 L122 204 L120 212 L118 204 Z" fill="url(#accent)"/>
+    <!-- Neck -->
+    <rect x="106" y="138" width="28" height="32" rx="12" fill="#d4a373"/>
+    <!-- Head -->
+    <ellipse cx="120" cy="105" rx="38" ry="44" fill="#deb38a"/>
+    <!-- Hair -->
+    <path d="M82 98 C82 64 102 52 122 52 C145 52 158 66 158 98 C153 80 142 74 120 74 C98 74 87 82 82 98 Z" fill="#1e293b"/>
+    <!-- Eyes & Brows -->
+    <path d="M96 96 Q104 92 112 95" fill="none" stroke="#1e293b" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M128 95 Q136 92 144 96" fill="none" stroke="#1e293b" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="104" cy="104" r="3.5" fill="#0f172a"/>
+    <circle cx="136" cy="104" r="3.5" fill="#0f172a"/>
+    <!-- Smile & Beard -->
+    <path d="M108 124 Q120 132 132 124" fill="none" stroke="#7c4a2d" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M86 116 C88 140 104 149 120 149 C136 149 152 140 154 116 C148 134 134 140 120 140 C106 140 92 134 86 116 Z" fill="#1e293b" fill-opacity="0.75"/>
+  </g>
+</svg>

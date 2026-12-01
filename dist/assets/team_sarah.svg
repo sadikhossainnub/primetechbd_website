@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#05060a"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <clipPath id="circle">
+      <circle cx="120" cy="120" r="118"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#circle)">
+    <rect width="240" height="240" fill="url(#bg)"/>
+    <circle cx="120" cy="120" r="105" fill="none" stroke="url(#accent)" stroke-opacity="0.2" stroke-width="1.5"/>
+    <!-- Back Hair -->
+    <path d="M72 102 C70 58 95 46 120 46 C145 46 170 58 168 102 L172 170 L68 170 Z" fill="#0f172a"/>
+    <!-- Blazer -->
+    <path d="M40 240 C44 184 76 164 120 164 C164 164 196 184 200 240 Z" fill="#111827" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1.5"/>
+    <path d="M100 164 L120 202 L140 164 Z" fill="url(#accent)" fill-opacity="0.85"/>
+    <!-- Neck -->
+    <rect x="108" y="138" width="24" height="30" rx="10" fill="#deb38a"/>
+    <!-- Face -->
+    <ellipse cx="120" cy="106" rx="35" ry="42" fill="#e6be98"/>
+    <!-- Front Hair -->
+    <path d="M84 96 C88 64 108 56 126 58 C144 60 154 74 156 96 C146 80 132 74 114 78 C98 82 90 88 84 96 Z" fill="#1e293b"/>
+    <!-- Eyes & Brows -->
+    <path d="M98 98 Q105 94 112 97" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M128 97 Q135 94 142 98" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="105" cy="105" r="3.3" fill="#0f172a"/>
+    <circle cx="135" cy="105" r="3.3" fill="#0f172a"/>
+    <!-- Smile -->
+    <path d="M110 124 Q120 131 130 124" fill="none" stroke="#9d4edd" stroke-opacity="0.7" stroke-width="2.3" stroke-linecap="round"/>
+  </g>
+</svg>

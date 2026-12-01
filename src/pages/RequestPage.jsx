@@ -289,6 +289,15 @@ const propertyModules = [
     { id: 'financials', name: 'Auto Billing & Rent', price: 25000, icon: Calculator, details: 'Automatic rent generation and utility billing.', subModules: ['Rent Invoicing', 'Penalty Calculation', 'Utility Meter Reading', 'Expense Accounting'] },
 ];
 
+const schoolModules = [
+    { id: 'student_admission', name: 'Student & Admission', price: 20000, icon: Users, details: 'Manage admissions, student profiles, and academic records.', subModules: ['Online Admission Form', 'Student Information System', 'ID Card Generation', 'Class & Section Allocation', 'Transfer Certificates'] },
+    { id: 'attendance_timetable', name: 'Attendance & Timetable', price: 15000, icon: ClipboardList, details: 'Automated daily attendance, routines, and SMS alerts.', subModules: ['Biometric / RFID Attendance', 'Class & Exam Routine', 'Teacher Substitution', 'Instant SMS Absence Alerts'] },
+    { id: 'exams_results', name: 'Exams & Grading', price: 20000, icon: GraduationCap, details: 'End-to-end exam scheduling, marksheets, and GPA calculation.', subModules: ['Admit Card & Seat Plan', 'Automated GPA/CGPA', 'Tabulation & Merit List', 'Digital Transcripts'] },
+    { id: 'fees_accounting', name: 'Fees & Accounts', price: 20000, icon: Calculator, details: 'Streamlined tuition billing, online payments, and school accounting.', subModules: ['Monthly Fee Invoicing', 'bKash / Nagad / Bank Sync', 'Fine & Scholarship Rules', 'Teacher Payroll & Expenses'] },
+    { id: 'parent_portal', name: 'Parent & Teacher Portal', price: 15000, icon: Smartphone, details: 'Connected web and mobile portal for parents, teachers, and students.', subModules: ['Homework & Notices', 'Live Fee Payment', 'Academic Progress Reports', 'Parent-Teacher Messaging'] },
+    { id: 'library_transport', name: 'Library & Transport', price: 10000, icon: Package, details: 'Manage library inventory, school buses, and hostel operations.', subModules: ['Book Issue & Return', 'Barcode Cataloging', 'Bus Route & GPS Tracking', 'Hostel / Dormitory Management'] },
+];
+
 const RequestPage = () => {
     const [selectedService, setSelectedService] = useState(null);
     const [selectedModules, setSelectedModules] = useState([]);
@@ -308,7 +317,8 @@ const RequestPage = () => {
         selectedService === 'pos' ? posModules :
             selectedService === 'mobile' ? mobileModules :
                 selectedService === 'hospital' ? hospitalModules :
-                    selectedService === 'property' ? propertyModules : [];
+                    selectedService === 'property' ? propertyModules :
+                        selectedService === 'school' ? schoolModules : [];
 
     const totalPrice = selectedModules.reduce((acc, moduleId) => {
         const module = currentModules.find(m => m.id === moduleId);
@@ -322,7 +332,7 @@ const RequestPage = () => {
     };
 
     const handleNext = () => {
-        if (step === 1 && (['erp', 'pos', 'mobile', 'hospital', 'property', 'manufacturing'].includes(selectedService))) {
+        if (step === 1 && (['erp', 'pos', 'mobile', 'hospital', 'property', 'manufacturing', 'school'].includes(selectedService))) {
             setStep(1.5);
         } else {
             setStep(2);

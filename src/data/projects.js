@@ -32,6 +32,56 @@ export const projects = [
         year: '2023'
     },
     {
+        id: 'school-management-system',
+        title: 'PrimeSchool ERP',
+        category: 'School Management System',
+        desc: 'All-in-one School Management System for admissions, attendance, exams, and fee automation.',
+        longDesc: 'PrimeSchool ERP is a complete school, college, and madrasa management system built for Bangladeshi institutions. It streamlines student admissions, biometric/RFID attendance, automated exam grading, online fee collection (bKash/Nagad/SSLCommerz), teacher payroll, library, transport, and real-time parent-teacher communication from one unified platform.',
+        features: [
+            'Online Admission & Digital Student Profiles',
+            'Biometric / RFID Attendance with Instant SMS Alerts',
+            'Automated Exam Routine, Admit Card & GPA/CGPA Results',
+            'Tuition & Fee Collection (bKash, Nagad, Rocket & Bank)',
+            'Dedicated Parent, Student & Teacher Web/Mobile Portals',
+            'Dynamic Class Routine & Teacher Substitution',
+            'Teacher & Staff HR, Leave & Automated Payroll',
+            'Library Cataloging, Barcode Issue & Return',
+            'School Bus Route & Live Transport Tracking',
+            'Hostel / Dormitory & Seat Allocation Management',
+            'Multi-Branch & Multi-Shift Academic Control',
+            'Real-Time Financial Reports & Defaulter Reminders'
+        ],
+        facilities: [
+            {
+                title: 'Student & Admission Management',
+                desc: 'Paperless online admission forms, merit list publishing, student ID cards with QR/barcode, class/section promotion, and transfer certificate generation.'
+            },
+            {
+                title: 'Smart Attendance & SMS Alerts',
+                desc: 'Biometric fingerprint and RFID card integration for students and staff, with automated instant SMS/push notifications to parents on arrival or absence.'
+            },
+            {
+                title: 'Exams, Marksheet & Grading',
+                desc: 'Custom grading systems (NCTB, English Medium, Madrasa), automated tabulation sheets, GPA/CGPA calculation, admit cards, and printable transcripts.'
+            },
+            {
+                title: 'Fees, Billing & Accounting',
+                desc: 'Automated monthly tuition invoicing, fine and scholarship rules, online payment gateway integration (bKash, Nagad, SSLCommerz), and full income-expense ledgers.'
+            },
+            {
+                title: 'Parent & Teacher Communication Portal',
+                desc: '24/7 portal for homework, class notes, notice boards, exam results, attendance history, and direct parent-teacher messaging.'
+            },
+            {
+                title: 'Library, Transport & Hostel Facilities',
+                desc: 'Complete book inventory with barcode scanning, school bus route & fee tracking, and hostel room/meal management.'
+            }
+        ],
+        img: '/assets/project_eduprime.png',
+        client: 'Schools & Colleges across Bangladesh',
+        year: '2025'
+    },
+    {
         id: 'skytrack-ota',
         title: 'SkyTrack OTA',
         category: 'Travel & Tourism',

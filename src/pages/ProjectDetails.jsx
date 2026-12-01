@@ -78,15 +78,41 @@ const ProjectDetails = () => {
                                 key={idx}
                                 initial={{ opacity: 0, y: 20 }}
                                 whileInView={{ opacity: 1, y: 0 }}
-                                transition={{ delay: idx * 0.1 }}
+                                transition={{ delay: idx * 0.05 }}
                                 viewport={{ once: true }}
                                 style={{ display: 'flex', gap: '15px', alignItems: 'center', padding: '1.5rem', background: 'rgba(255,255,255,0.03)', borderRadius: '16px' }}
                             >
-                                <CheckCircle2 size={24} color="var(--accent)" />
+                                <CheckCircle2 size={24} color="var(--accent)" style={{ flexShrink: 0 }} />
                                 <span style={{ fontSize: '1.1rem', fontWeight: '500' }}>{feature}</span>
                             </motion.div>
                         ))}
                     </div>
+
+                    {project.facilities && project.facilities.length > 0 && (
+                        <div style={{ marginTop: '5rem' }}>
+                            <h2 style={{ fontSize: '2.5rem', marginBottom: '3rem' }}>Facilities & Modules Included</h2>
+                            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '2rem' }}>
+                                {project.facilities.map((facility, idx) => (
+                                    <motion.div
+                                        key={idx}
+                                        initial={{ opacity: 0, y: 20 }}
+                                        whileInView={{ opacity: 1, y: 0 }}
+                                        transition={{ delay: idx * 0.08 }}
+                                        viewport={{ once: true }}
+                                        style={{
+                                            padding: '2rem',
+                                            background: 'rgba(255,255,255,0.03)',
+                                            border: '1px solid var(--glass-border)',
+                                            borderRadius: '20px'
+                                        }}
+                                    >
+                                        <h3 style={{ fontSize: '1.25rem', marginBottom: '0.8rem', color: 'var(--accent)' }}>{facility.title}</h3>
+                                        <p style={{ color: 'var(--text-secondary)', lineHeight: '1.7', fontSize: '0.98rem' }}>{facility.desc}</p>
+                                    </motion.div>
+                                ))}
+                            </div>
+                        </div>
+                    )}
                 </div>
             </section>
 
