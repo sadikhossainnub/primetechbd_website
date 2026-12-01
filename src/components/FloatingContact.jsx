@@ -11,7 +11,7 @@ const FloatingContact = () => {
         <div style={{ position: 'fixed', bottom: '30px', right: '30px', zIndex: 9999, display: 'flex', flexDirection: 'column', gap: '15px' }}>
             {/* WhatsApp */}
             <motion.a
-                href="https://wa.me/8809696221112"
+                href="https://wa.me/8801751121112"
                 target="_blank"
                 rel="noreferrer"
                 whileHover={{ scale: 1.1 }}
